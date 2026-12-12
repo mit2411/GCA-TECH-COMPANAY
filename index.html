@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GCA — Autonomous AI Cybersecurity & Bug Hunt Command Center</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f172a;
+      --surface-2: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --emerald: #10b981;
+      --amber: #f59e0b;
+      --danger: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', system-ui, sans-serif; }
+    body { background: var(--bg); color: var(--text); min-height: 100vh; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1.25rem 2.5rem; background: var(--surface); border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 0.75rem; font-weight: 700; font-size: 1.25rem; letter-spacing: 0.5px; }
+    .badge { background: rgba(56, 189, 248, 0.15); color: var(--accent); padding: 0.25rem 0.65rem; border-radius: 999px; font-size: 0.75rem; border: 1px solid rgba(56, 189, 248, 0.3); }
+    main { max-width: 1200px; margin: 2rem auto; padding: 0 1.5rem; display: grid; gap: 1.75rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .stat-label { color: var(--muted); font-size: 0.85rem; }
+    .stat-val { font-size: 1.85rem; font-weight: 700; margin-top: 0.35rem; color: var(--accent); }
+    .form-row { display: grid; grid-template-columns: 2fr 1.5fr 1fr auto; gap: 0.85rem; margin-top: 1rem; }
+    input, select, button {
+      padding: 0.75rem 1rem; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-size: 0.95rem;
+    }
+    button { background: var(--accent); color: #04101d; font-weight: 700; cursor: pointer; border: none; transition: 0.2s; }
+    button:hover { opacity: 0.9; }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .checkbox-row { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.85rem; color: var(--muted); font-size: 0.85rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 0.85rem; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    .sev-HIGH, .sev-CRITICAL { color: var(--danger); font-weight: 700; }
+    .sev-MEDIUM { color: var(--amber); font-weight: 700; }
+    .sev-LOW { color: var(--emerald); font-weight: 700; }
+    code { background: var(--surface-2); padding: 0.2rem 0.45rem; border-radius: 4px; font-size: 0.82rem; color: #e2e8f0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span>🛡️ GCA — GLOBAL CYBERSECURITY AGENCY</span>
+      <span class="badge">AI AUTONOMOUS ENGINE v2.6</span>
+    </div>
+    <span style="color: var(--emerald); font-size: 0.85rem;">● Multi-Agent Recon & Triage Online</span>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Launch Autonomous Bug Hunt & Attack Surface Scan</h2>
+      <p style="color: var(--muted); font-size: 0.9rem; margin-top: 0.3rem;">
+        Deploy AI Recon & Triage Agents against authorized Bug Bounty scopes or enterprise domains.
+      </p>
+      <div class="form-row">
+        <input id="domainInput" type="text" placeholder="Target domain (e.g., example.com)" value="example.com" />
+        <input id="programInput" type="text" placeholder="Program / Scope Name" value="HackerOne Authorized Scope" />
+        <select id="depthSelect">
+          <option value="fast">Fast Recon</option>
+          <option value="standard" selected>Standard Audit</option>
+          <option value="deep">Deep AI Hunt</option>
+        </select>
+        <button id="scanBtn" onclick="runScan()">Launch AI Hunt</button>
+      </div>
+      <label class="checkbox-row">
+        <input id="scopeCheck" type="checkbox" checked />
+        I confirm explicit authorization to test this target under Bug Bounty scope or written enterprise agreement.
+      </label>
+    </section>
+
+    <section class="grid-3">
+      <div class="card"><div class="stat-label">Discovered Edge Assets</div><div id="assetCount" class="stat-val">0</div></div>
+      <div class="card"><div class="stat-label">Triaged Findings</div><div id="findingCount" class="stat-val">0</div></div>
+      <div class="card"><div class="stat-label">Attack Surface Risk Score</div><div id="riskScore" class="stat-val">0.0 / 10</div></div>
+    </section>
+
+    <section class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <h3>Autonomous AI Triage Findings</h3>
+        <button onclick="downloadJSON()" style="background: var(--surface-2); color: var(--text); font-size: 0.85rem;">Export JSON Report</button>
+      </div>
+      <p id="execSummary" style="color: var(--muted); font-size: 0.9rem; margin-top: 0.5rem;">Run a scan to view real-time AI vulnerability analysis and PoC verification commands.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Severity</th>
+            <th>CVSS</th>
+            <th>Vulnerability & AI Analysis</th>
+            <th>Endpoint & PoC</th>
+          </tr>
+        </thead>
+        <tbody id="findingsBody">
+          <tr><td colspan="5" style="color: var(--muted); text-align:center;">No active scan results yet.</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script>
+    let latestReport = null;
+
+    async function runScan() {
+      const btn = document.getElementById('scanBtn');
+      const target_domain = document.getElementById('domainInput').value;
+      const program_name = document.getElementById('programInput').value;
+      const scan_depth = document.getElementById('depthSelect').value;
+      const authorized_scope_confirmed = document.getElementById('scopeCheck').checked;
+
+      btn.disabled = true;
+      btn.textContent = "AI Agents Hunting...";
+
+      try {
+        const res = await fetch('/api/v1/scans/launch', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ target_domain, program_name, scan_depth, authorized_scope_confirmed })
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Scan failed");
+
+        latestReport = data;
+        document.getElementById('assetCount').textContent = data.assets_discovered.length;
+        document.getElementById('findingCount').textContent = data.findings.length;
+        document.getElementById('riskScore').textContent = `${data.risk_score} / 10`;
+        document.getElementById('execSummary').textContent = data.executive_summary;
+
+        const tbody = document.getElementById('findingsBody');
+        tbody.innerHTML = data.findings.length ? data.findings.map(f => `
+          <tr>
+            <td><code>${f.id}</code></td>
+            <td class="sev-${f.severity}">${f.severity}</td>
+            <td>${f.cvss_score}</td>
+            <td><strong>${f.title}</strong> (${f.cwe})<br><span style="color:#94a3b8;font-size:0.83rem;">${f.ai_analysis}</span></td>
+            <td><code>${f.endpoint}</code><br><code style="display:inline-block;margin-top:4px;">${f.poc_curl}</code></td>
+          </tr>
+        `).join('') : '<tr><td colspan="5" style="text-align:center;">No high-risk exposures detected.</td></tr>';
+      } catch (err) {
+        alert(err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Launch AI Hunt";
+      }
+    }
+
+    function downloadJSON() {
+      if (!latestReport) return alert("Run a scan first to export a report.");
+      const blob = new Blob([JSON.stringify(latestReport, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `${latestReport.scan_id}_${latestReport.target_domain}.json`;
+      a.click();
+    }
+  </script>
+</body>
+</html>
