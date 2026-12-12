@@ -3,476 +3,273 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="GCA WorkHub - AI-Native Client-to-Cash Operating System for Freelancers & Micro-Agencies. CRM, GST/International Invoicing, Tasks & AI Follow-ups in one platform." />
-  <meta name="keywords" content="freelancer CRM, GST invoicing, AI follow-up, micro-agency tools, invoice generator India" />
-  <title>GCA WorkHub — AI-Native Client-to-Cash OS</title>
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-
-  <!-- Main CSS -->
+  <title>GCA WorkHub — AI-Powered Client-to-Cash Workspace</title>
+  <meta name="description" content="CRM, GST & International Invoices, Tasks, and AI Follow-ups in one workspace for Indian freelancers and micro-agencies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- ===== NAVBAR ===== -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-container">
-      <a href="#home" class="logo">
-        <span class="logo-icon">⚡</span>
-        <span class="logo-text">GCA <span class="logo-highlight">WorkHub</span></span>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">⚡</div>
+        <span>GCA WorkHub</span>
       </a>
-
-      <nav class="nav-links" id="navLinks">
-        <a href="#features" class="nav-link">Features</a>
-        <a href="#how-it-works" class="nav-link">How It Works</a>
-        <a href="#pricing" class="nav-link">Pricing</a>
-        <a href="#faq" class="nav-link">FAQ</a>
-        <a href="#waitlist" class="btn btn-primary btn-sm nav-cta">Join Waitlist</a>
-      </nav>
-
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <!-- ===== HERO SECTION ===== -->
-  <section class="hero" id="home">
-    <div class="hero-bg-glow"></div>
-    <div class="container hero-container">
-      <div class="hero-badge">
-        <span class="badge-dot"></span>
-        AI-Native Client-to-Cash Operating System
+      <div class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#how">How it Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#waitlist" class="btn-nav">Get Early Access</a>
       </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+  </nav>
 
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-badge">✨ AI-Native Client-to-Cash OS for Indian Freelancers</div>
       <h1 class="hero-title">
-        Stop Using <span class="strike">5 Tools</span>.<br />
-        Run Your Entire Freelance Business From <span class="gradient-text">One AI Workspace</span>.
+        Replace 5 tools with<br/>
+        <span class="gradient-text">one AI workspace.</span>
       </h1>
-
       <p class="hero-subtitle">
-        CRM, GST &amp; International Invoicing, Tasks, and AI Follow-up Emails — all in one unified platform.
-        Built for Indian freelancers &amp; micro-agencies who are tired of scattered data and ₹15,000/mo tool bills.
+        CRM, GST & International Invoices, Tasks, and AI follow-ups — built for
+        freelancers and micro-agencies who are tired of Excel and Zoho.
       </p>
-
-      <div class="hero-actions">
-        <a href="#waitlist" class="btn btn-primary btn-lg">Get Early Access — Free</a>
-        <a href="#how-it-works" class="btn btn-outline btn-lg">See How It Works</a>
+      <div class="hero-cta">
+        <a href="#waitlist" class="btn-primary">Get Early Access — Free →</a>
+        <a href="#how" class="btn-secondary">See how it works</a>
+      </div>
+      <div class="hero-checks">
+        <span>✅ No credit card</span>
+        <span>✅ Free forever plan</span>
+        <span>✅ Set up in 60 seconds</span>
       </div>
 
-      <div class="hero-stats">
-        <div class="stat">
-          <span class="stat-number" data-count="1">0</span><span class="stat-suffix">Click</span>
-          <span class="stat-label">Invoice Generation</span>
+      <div class="dashboard-mockup">
+        <div class="browser-bar">
+          <div class="dots">
+            <span style="background:#f87171"></span>
+            <span style="background:#fbbf24"></span>
+            <span style="background:#34d399"></span>
+          </div>
+          <div class="url-bar">app.gcaworkhub.com/dashboard</div>
         </div>
-        <div class="stat">
-          <span class="stat-number" data-count="75">0</span><span class="stat-suffix">%+</span>
-          <span class="stat-label">Gross Margin</span>
+        <div class="dashboard-body">
+          <div class="stat-grid">
+            <div class="stat-card">
+              <p class="stat-label">Pending Invoices</p>
+              <p class="stat-value">₹1,24,500</p>
+              <p class="stat-sub warn">3 overdue</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-label">Active Leads</p>
+              <p class="stat-value">28</p>
+              <p class="stat-sub">+5 this week</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-label">Paid This Month</p>
+              <p class="stat-value">₹3,50,000</p>
+              <p class="stat-sub">↑ 18% MoM</p>
+            </div>
+          </div>
+          <div class="ai-card">
+            <p class="ai-label">✨ AI Suggested Follow-up</p>
+            <p class="ai-text">"Hi Rohan, just following up on the website proposal we discussed. Happy to adjust the scope if needed..."</p>
+          </div>
         </div>
-        <div class="stat">
-          <span class="stat-number" data-count="0">0</span><span class="stat-suffix">₹0</span>
-          <span class="stat-label">Setup Cost</span>
-        </div>
-        <div class="stat">
-          <span class="stat-number" data-count="24">0</span><span class="stat-suffix">/7</span>
-          <span class="stat-label">AI Follow-ups</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== PAIN POINTS SECTION ===== -->
-  <section class="section pain-section">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">The Freelancer's <span class="text-danger">₹15,000/Month</span> Problem</h2>
-        <p class="section-subtitle">You're paying for 5 different tools that still don't talk to each other.</p>
-      </div>
-
-      <div class="pain-grid">
-        <div class="pain-card">
-          <div class="pain-icon">📊</div>
-          <h3>Excel CRM</h3>
-          <p>Leads scattered across sheets. No follow-ups, no pipeline visibility.</p>
-          <span class="pain-cost">₹0 but costs you deals</span>
-        </div>
-        <div class="pain-card">
-          <div class="pain-icon">📝</div>
-          <h3>Word Quotes</h3>
-          <p>Manually typing proposals that take 30+ minutes each time.</p>
-          <span class="pain-cost">2–3 hrs/week wasted</span>
-        </div>
-        <div class="pain-card">
-          <div class="pain-icon">🧾</div>
-          <h3>Zoho / Wave</h3>
-          <p>Separate invoicing tool. GST calculations, monthly fees, no integration.</p>
-          <span class="pain-cost">₹1,500–₹5,000/mo</span>
-        </div>
-        <div class="pain-card">
-          <div class="pain-icon">💬</div>
-          <h3>ChatGPT</h3>
-          <p>Copy-pasting client context to write emails. No memory, no automation.</p>
-          <span class="pain-cost">₹1,700/mo + time</span>
-        </div>
-      </div>
-
-      <div class="pain-solution">
-        <p>GCA WorkHub replaces <strong>all of them</strong> with one intelligent workspace.</p>
       </div>
     </div>
   </section>
 
-  <!-- ===== FEATURES SECTION ===== -->
-  <section class="section features-section" id="features">
+  <!-- FEATURES -->
+  <section class="section" id="features">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title">Everything You Need. <span class="gradient-text">Nothing You Don't.</span></h2>
-        <p class="section-subtitle">A unified Client-to-Cash operating system — from first lead to final payment.</p>
+        <p class="section-kicker">Everything you need</p>
+        <h2 class="section-title">Stop juggling 5 tools</h2>
+        <p class="section-subtitle">Excel for leads, Word for quotes, Zoho for invoices, ChatGPT for emails — GCA WorkHub replaces all of them.</p>
       </div>
-
       <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">🎯</div>
-          <h3>AI-Powered CRM Pipeline</h3>
-          <p>Kanban board with stages: New → Contacted → Proposal Sent → Won. Every lead auto-triggers AI follow-up emails.</p>
-          <ul class="feature-list">
-            <li>Drag &amp; drop pipeline</li>
-            <li>Auto follow-up drafts</li>
-            <li>Lead scoring</li>
-          </ul>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">🧾</div>
-          <h3>GST &amp; International Invoicing</h3>
-          <p>One-click invoice generation with automatic GST calculation for Indian clients and multi-currency support for global clients.</p>
-          <ul class="feature-list">
-            <li>Auto GST calculator</li>
-            <li>PDF invoice templates</li>
-            <li>Payment status tracking</li>
-          </ul>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">🤖</div>
-          <h3>AI Follow-ups &amp; Reminders</h3>
-          <p>Gemini Flash &amp; Groq-powered AI writes contextual follow-up emails, payment reminders, and proposal summaries automatically.</p>
-          <ul class="feature-list">
-            <li>Context-aware emails</li>
-            <li>Automated reminders</li>
-            <li>Proposal summarizer</li>
-          </ul>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">✅</div>
-          <h3>Task &amp; Project Manager</h3>
-          <p>When a deal is won, project tasks auto-generate from your proposal line items. No more manual setup.</p>
-          <ul class="feature-list">
-            <li>Auto task generation</li>
-            <li>Deadline tracking</li>
-            <li>Client portal access</li>
-          </ul>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">💳</div>
-          <h3>Integrated Payments</h3>
-          <p>Razorpay &amp; Stripe webhooks update invoice status automatically. Get paid in INR or USD without leaving the dashboard.</p>
-          <ul class="feature-list">
-            <li>Razorpay integration</li>
-            <li>Stripe for global clients</li>
-            <li>Auto payment receipts</li>
-          </ul>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">📈</div>
-          <h3>Revenue Dashboard</h3>
-          <p>Today's pending tasks, unpaid invoices, monthly revenue, and pipeline value — all on one KPI dashboard.</p>
-          <ul class="feature-list">
-            <li>Real-time metrics</li>
-            <li>Cash flow forecast</li>
-            <li>Tax liability tracker</li>
-          </ul>
-        </div>
+        <div class="feature-card"><div class="feature-icon">👥</div><h3>Smart CRM Pipeline</h3><p>Kanban board with drag-and-drop. Track leads from New → Contacted → Proposal → Won without spreadsheets.</p></div>
+        <div class="feature-card"><div class="feature-icon">📄</div><h3>GST + International Invoices</h3><p>One-click GST tax calculation. Switch to USD/EUR for international clients. Auto-generated PDF.</p></div>
+        <div class="feature-card"><div class="feature-icon">✨</div><h3>AI Follow-up Emails</h3><p>Gemini & Groq-powered. Write personalized follow-up drafts in 3 seconds. Never lose a lead again.</p></div>
+        <div class="feature-card"><div class="feature-icon">📊</div><h3>Unified Dashboard</h3><p>See today's tasks, pending invoices, and revenue at a glance. One workspace, zero tab-switching.</p></div>
+        <div class="feature-card"><div class="feature-icon">🔔</div><h3>Auto Payment Reminders</h3><p>Invoice due dates trigger automatic email reminders via Resend. No more awkward payment calls.</p></div>
+        <div class="feature-card"><div class="feature-icon">🛡️</div><h3>Multi-Tenant Secure</h3><p>Strict org-level data isolation. Your data is yours. Supabase Postgres + JWT authentication.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- ===== HOW IT WORKS ===== -->
-  <section class="section how-section" id="how-it-works">
+  <!-- HOW IT WORKS -->
+  <section class="section section-gray" id="how">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title">From Lead to Cash in <span class="gradient-text">4 Simple Steps</span></h2>
-        <p class="section-subtitle">The AI handles the repetitive work. You focus on the craft.</p>
+        <p class="section-kicker">How it works</p>
+        <h2 class="section-title">From lead to payment in 4 steps</h2>
       </div>
-
-      <div class="steps-container">
-        <div class="step">
-          <div class="step-number">01</div>
-          <div class="step-content">
-            <h3>Add a Lead</h3>
-            <p>Drop a prospect into your pipeline. AI instantly drafts a personalised intro email.</p>
-          </div>
-        </div>
-
-        <div class="step-connector"></div>
-
-        <div class="step">
-          <div class="step-number">02</div>
-          <div class="step-content">
-            <h3>Generate Quote</h3>
-            <p>One click turns your scope into a professional proposal with line items and pricing.</p>
-          </div>
-        </div>
-
-        <div class="step-connector"></div>
-
-        <div class="step">
-          <div class="step-number">03</div>
-          <div class="step-content">
-            <h3>Win the Deal</h3>
-            <p>Mark as Won. GST/International invoice auto-generates. Project tasks created instantly.</p>
-          </div>
-        </div>
-
-        <div class="step-connector"></div>
-
-        <div class="step">
-          <div class="step-number">04</div>
-          <div class="step-content">
-            <h3>Get Paid</h3>
-            <p>Automated reminders chase payment. Razorpay/Stripe marks invoice as Paid.</p>
-          </div>
-        </div>
+      <div class="steps-grid">
+        <div class="step-card"><div class="step-top"><div class="step-icon">➕</div><span class="step-num">01</span></div><h3>Add a lead</h3><p>New client? Just type name + email. Takes 5 seconds.</p></div>
+        <div class="step-card"><div class="step-top"><div class="step-icon">✨</div><span class="step-num">02</span></div><h3>AI writes follow-up</h3><p>Groq/Gemini drafts a personalized email. You hit send.</p></div>
+        <div class="step-card"><div class="step-top"><div class="step-icon">📄</div><span class="step-num">03</span></div><h3>One-click invoice</h3><p>Deal won? Convert to GST/International invoice instantly.</p></div>
+        <div class="step-card"><div class="step-top"><div class="step-icon">✅</div><span class="step-num">04</span></div><h3>Get paid</h3><p>Auto-reminders chase payment. You focus on new work.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- ===== PRICING SECTION ===== -->
-  <section class="section pricing-section" id="pricing">
+  <!-- PRICING -->
+  <section class="section" id="pricing">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title">Simple Pricing. <span class="gradient-text">Serious Value.</span></h2>
-        <p class="section-subtitle">Start free. Upgrade when you're ready to scale.</p>
+        <p class="section-kicker">Pricing</p>
+        <h2 class="section-title">Simple, honest pricing</h2>
+        <p class="section-subtitle">Start free. Upgrade when you start making money. No hidden fees.</p>
       </div>
-
       <div class="pricing-grid">
-        <!-- Free -->
         <div class="pricing-card">
-          <div class="pricing-badge">Start Here</div>
-          <h3 class="pricing-name">Solo</h3>
-          <div class="pricing-price">
-            <span class="currency">₹</span><span class="amount">0</span><span class="period">/month</span>
-          </div>
-          <p class="pricing-desc">For freelancers just getting started.</p>
-          <ul class="pricing-features">
-            <li>✓ Up to 10 clients</li>
-            <li>✓ 5 invoices/month</li>
-            <li>✓ AI follow-up emails (20/mo)</li>
-            <li>✓ Basic CRM pipeline</li>
-            <li>✓ GST invoice template</li>
+          <h3>Starter</h3>
+          <p class="plan-desc">For solo freelancers just getting started.</p>
+          <div class="price"><span class="price-num">₹0</span><span class="price-period">Forever Free</span></div>
+          <ul class="plan-features">
+            <li>✓ Up to 5 clients</li><li>✓ 10 invoices / month</li>
+            <li>✓ Basic CRM pipeline</li><li>✓ AI follow-up (limited)</li><li>✓ Email support</li>
           </ul>
-          <a href="#waitlist" class="btn btn-outline btn-block">Get Started Free</a>
+          <a href="#waitlist" class="btn-plan">Start Free</a>
         </div>
-
-        <!-- Pro (Popular) -->
-        <div class="pricing-card pricing-popular">
-          <div class="pricing-badge pricing-badge-popular">🔥 Most Popular</div>
-          <h3 class="pricing-name">Pro</h3>
-          <div class="pricing-price">
-            <span class="currency">₹</span><span class="amount">2,499</span><span class="period">/month</span>
-          </div>
-          <p class="pricing-desc">For serious freelancers &amp; small teams.</p>
-          <ul class="pricing-features">
-            <li>✓ Unlimited clients</li>
-            <li>✓ Unlimited invoices</li>
-            <li>✓ Unlimited AI follow-ups</li>
-            <li>✓ Razorpay &amp; Stripe integration</li>
-            <li>✓ International invoicing (USD/EUR/GBP)</li>
-            <li>✓ Automated payment reminders</li>
-            <li>✓ Revenue dashboard</li>
+        <div class="pricing-card pricing-featured">
+          <div class="plan-badge">Most Popular</div>
+          <h3>Pro</h3>
+          <p class="plan-desc">For serious freelancers & micro-agencies.</p>
+          <div class="price"><span class="price-num">₹2,499</span><span class="price-period">/ month</span></div>
+          <ul class="plan-features">
+            <li>✓ Unlimited clients</li><li>✓ Unlimited invoices</li>
+            <li>✓ Full Kanban CRM</li><li>✓ Unlimited AI follow-ups</li>
+            <li>✓ GST + International invoices</li><li>✓ PDF invoice branding</li>
+            <li>✓ Priority email support</li>
           </ul>
-          <a href="#waitlist" class="btn btn-primary btn-block">Join Waitlist — Early Bird</a>
+          <a href="#waitlist" class="btn-plan btn-plan-primary">Start 14-Day Trial</a>
         </div>
-
-        <!-- Agency -->
         <div class="pricing-card">
-          <div class="pricing-badge">For Teams</div>
-          <h3 class="pricing-name">Agency</h3>
-          <div class="pricing-price">
-            <span class="currency">₹</span><span class="amount">6,999</span><span class="period">/month</span>
-          </div>
-          <p class="pricing-desc">For micro-agencies with 3–10 members.</p>
-          <ul class="pricing-features">
-            <li>✓ Everything in Pro</li>
-            <li>✓ 5 team members included</li>
-            <li>✓ Role-based access control</li>
-            <li>✓ Client portal</li>
-            <li>✓ Priority support</li>
-            <li>✓ White-label invoices</li>
+          <h3>Agency</h3>
+          <p class="plan-desc">For teams of 3-10 people.</p>
+          <div class="price"><span class="price-num">₹6,999</span><span class="price-period">/ month</span></div>
+          <ul class="plan-features">
+            <li>✓ Everything in Pro</li><li>✓ Multi-user team access</li>
+            <li>✓ Roles & permissions</li><li>✓ Bulk invoicing</li>
+            <li>✓ CSV import / export</li><li>✓ Dedicated onboarding</li>
           </ul>
-          <a href="#waitlist" class="btn btn-outline btn-block">Contact Us</a>
+          <a href="#waitlist" class="btn-plan">Contact Sales</a>
         </div>
       </div>
-
-      <p class="pricing-note">
-        💡 <strong>Zero setup cost.</strong> No credit card required. Cancel anytime. Built with free-tier infrastructure so your money goes to growth, not overhead.
-      </p>
     </div>
   </section>
 
-  <!-- ===== FAQ SECTION ===== -->
-  <section class="section faq-section" id="faq">
+  <!-- TESTIMONIALS -->
+  <section class="section section-gray">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
-        <p class="section-subtitle">Everything you need to know before getting started.</p>
+        <p class="section-kicker">Loved by freelancers</p>
+        <h2 class="section-title">Real people, real results</h2>
       </div>
-
-      <div class="faq-container">
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>Is GCA WorkHub really free to start?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>Yes. Our Solo plan is completely free forever with up to 10 clients and 5 invoices per month. No credit card required. The Pro plan is available at ₹2,499/month for unlimited usage.</p>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Pehle 4 alag tools use karta tha — Excel, Word, Zoho, ChatGPT. Ab sab ek jagah. 3 ghante save hote hain weekly."</p>
+          <div class="testimonial-author">
+            <div class="avatar">RM</div>
+            <div><strong>Rahul Mehta</strong><br/><small>Freelance Web Developer, Pune</small></div>
           </div>
         </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>Does it support GST invoicing for Indian clients?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>Absolutely. GCA WorkHub automatically calculates CGST, SGST, and IGST based on client location. Invoices are generated as clean, printable A4 PDFs that comply with Indian GST requirements.</p>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"GST invoice creation 20 min se 2 min ho gaya. International clients ko USD invoice bhejna is just one click."</p>
+          <div class="testimonial-author">
+            <div class="avatar">PS</div>
+            <div><strong>Priya Sharma</strong><br/><small>Design Studio Owner, Bangalore</small></div>
           </div>
         </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>Can I invoice international clients in USD?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>Yes. Pro and Agency plans support multi-currency invoicing (USD, EUR, GBP, AUD, and more). Stripe integration lets international clients pay directly on the invoice.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>How does the AI follow-up feature work?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>Powered by Gemini Flash and Groq, the AI reads your client context (industry, previous conversations, deal stage) and drafts personalised follow-up emails and payment reminders. You can edit before sending — it's a draft, not a send button.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>Is my client data secure?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>Yes. We use multi-tenant architecture with strict organization-level data isolation. All data is encrypted in transit (SSL) and at rest (Supabase PostgreSQL). Only you can access your client data.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>When will GCA WorkHub launch?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>We're currently in private beta. Join the waitlist today and you'll get early access within 2–3 weeks, plus lifetime early-bird pricing locked at ₹1,999/month for Pro.</p>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"AI follow-up feature is a game-changer. 4 cold leads ne reply kiya in 2 weeks. Worth every rupee."</p>
+          <div class="testimonial-author">
+            <div class="avatar">AP</div>
+            <div><strong>Arjun Patel</strong><br/><small>Solo Agency, Ahmedabad</small></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== WAITLIST CTA ===== -->
-  <section class="section waitlist-section" id="waitlist">
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container container-narrow">
+      <div class="section-header">
+        <p class="section-kicker">FAQ</p>
+        <h2 class="section-title">Common questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item"><button class="faq-q">Is it really free to start? <span>▾</span></button><div class="faq-a">Yes! The Starter plan is free forever with 5 clients and 10 invoices/month. No credit card required.</div></div>
+        <div class="faq-item"><button class="faq-q">Does it support GST invoicing for India? <span>▾</span></button><div class="faq-a">Absolutely. Built specifically for Indian freelancers — auto GST calculation, GSTIN fields, and CGST/SGST/IGST breakdown.</div></div>
+        <div class="faq-item"><button class="faq-q">Can I invoice international clients in USD? <span>▾</span></button><div class="faq-a">Yes. Switch currency to USD, EUR, GBP and more. International invoice templates included.</div></div>
+        <div class="faq-item"><button class="faq-q">How does the AI follow-up work? <span>▾</span></button><div class="faq-a">Powered by Gemini & Groq free tiers. Enter lead name and context, AI writes a personalized email in seconds.</div></div>
+        <div class="faq-item"><button class="faq-q">Do I need to install anything? <span>▾</span></button><div class="faq-a">No. GCA WorkHub runs in your browser and is installable as a PWA on desktop and mobile.</div></div>
+        <div class="faq-item"><button class="faq-q">Is my data safe? <span>▾</span></button><div class="faq-a">Yes. Strict multi-tenant isolation means your data is never mixed with another agency's. Encrypted in transit.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAITLIST -->
+  <section class="section" id="waitlist">
+    <div class="container container-narrow">
+      <div class="cta-banner">
+        <div class="cta-badge">⚡ Limited early access spots</div>
+        <h2>Ready to ditch the spreadsheet?</h2>
+        <p>Join the waitlist. Get 50% off Pro for life when we launch.</p>
+        <form class="waitlist-form" id="waitlistForm" name="waitlist" netlify>
+          <input type="hidden" name="form-name" value="waitlist" />
+          <input type="text" name="name" placeholder="Your full name" required />
+          <input type="email" name="email" placeholder="your@email.com" required />
+          <select name="role">
+            <option value="">What do you do?</option>
+            <option value="freelancer">Freelancer</option>
+            <option value="agency">Micro-agency owner</option>
+            <option value="consultant">Consultant</option>
+            <option value="other">Other</option>
+          </select>
+          <button type="submit" class="btn-primary">Reserve My Spot →</button>
+        </form>
+        <div class="waitlist-success" id="waitlistSuccess" style="display:none">
+          🎉 You're on the list! We'll email you as soon as early access opens.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
     <div class="container">
-      <div class="waitlist-card">
-        <div class="waitlist-content">
-          <h2>Ready to Get <span class="gradient-text">Organised</span>?</h2>
-          <p>Join 500+ freelancers on the waitlist. Be the first to access the AI-native Client-to-Cash workspace.</p>
-
-          <form class="waitlist-form" id="waitlistForm">
-            <div class="form-group">
-              <input type="text" id="name" name="name" placeholder="Your Name" required />
-            </div>
-            <div class="form-group">
-              <input type="email" id="email" name="email" placeholder="you@email.com" required />
-            </div>
-            <div class="form-group">
-              <select id="role" name="role" required>
-                <option value="">I am a...</option>
-                <option value="freelancer">Freelancer</option>
-                <option value="agency-owner">Agency Owner</option>
-                <option value="consultant">Consultant</option>
-                <option value="designer">Designer / Developer</option>
-                <option value="other">Other</option>
-              </select>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block">
-              Join the Waitlist →
-            </button>
-          </form>
-
-          <p class="waitlist-note">🔒 We'll never spam you. Unsubscribe anytime.</p>
+      <div class="footer-grid">
+        <div>
+          <div class="logo"><div class="logo-icon">⚡</div><span>GCA WorkHub</span></div>
+          <p class="footer-desc">AI-powered Client-to-Cash workspace for Indian freelancers and micro-agencies.</p>
         </div>
-
-        <div class="waitlist-visual">
-          <div class="mock-dashboard">
-            <div class="mock-header">
-              <span class="mock-dot mock-red"></span>
-              <span class="mock-dot mock-yellow"></span>
-              <span class="mock-dot mock-green"></span>
-              <span class="mock-title">GCA WorkHub Dashboard</span>
-            </div>
-            <div class="mock-stats">
-              <div class="mock-stat">
-                <span class="mock-stat-label">Revenue</span>
-                <span class="mock-stat-value">₹1,24,500</span>
-              </div>
-              <div class="mock-stat">
-                <span class="mock-stat-label">Pending</span>
-                <span class="mock-stat-value">₹48,200</span>
-              </div>
-              <div class="mock-stat">
-                <span class="mock-stat-label">Leads</span>
-                <span class="mock-stat-value">12 Active</span>
-              </div>
-            </div>
-            <div class="mock-chart">
-              <div class="mock-bar" style="height: 40%"></div>
-              <div class="mock-bar" style="height: 65%"></div>
-              <div class="mock-bar" style="height: 50%"></div>
-              <div class="mock-bar" style="height: 80%"></div>
-              <div class="mock-bar" style="height: 95%"></div>
-              <div class="mock-bar" style="height: 70%"></div>
-            </div>
-            <div class="mock-pipeline">
-              <div class="mock-tag">New Lead → AI Follow-up Sent ✉️</div>
-              <div class="mock-tag">Proposal Sent → Auto-reminder 🕒</div>
-              <div class="mock-tag">Invoice Paid ✓ ₹24,500</div>
-            </div>
-          </div>
-        </div>
+        <div><h4>Product</h4><ul><li><a href="#features">Features</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="#waitlist">Early Access</a></li><li><a href="#">About</a></li><li><a href="#">Contact</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li><li><a href="#">Refund Policy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 GCA WorkHub. All rights reserved.</p>
+        <p>Made in India 🇮🇳</p>
       </div>
     </div>
-  </section>
+  </footer>
 
-  <!-- ===== FOOTER =====
+  <script src="script.js"></script>
+</body>
+  </html>
